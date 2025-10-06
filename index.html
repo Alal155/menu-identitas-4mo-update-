@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Identitas</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">   <!--main container-->
+      <div class="form">  <!--form container-->
+        <div class="cont-input">  <!--input container-->
+          <div class="cont-nama">   <!--container nama-->
+            <label class="txt-nama">nama</label>
+            <input type="text" name="nama" id="nama" />
+          </div>
+          <div class="cont-tgl">  <!--container tanggal-->
+            <label class="txt-tgl">tanggal</label>
+            <input type="date" name="tgl" id="tanggal" />
+            <input type="text" name="usia" id="usia" class="age-box" disabled />
+          </div>
+          <div class="cont-kelas">  <!--container kelas-->
+            <label class="txt-kelas">kelas</label>
+            <input type="text" name="kelas" id="kelas" />
+          </div>
+          <div class="cont-jr"> <!--container jurusan-->
+            <label class="txt-jr">jurusan</label>
+            <input type="text" name="jr" id="jurusan" />
+          </div>
+        </div>
+        <div class="output" id="output"></div>  <!--output-->
+      </div>
+      <div class="btn"> <!--container button-->
+        <button class="button-tambah" onclick="tambahData()">tambah</button>
+        <button class="button-hapus" onclick="hapusData()">hapus</button>
+      </div>
+    </div>
+  </body>
+</html>
